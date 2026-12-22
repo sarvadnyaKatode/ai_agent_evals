@@ -221,6 +221,9 @@ See [`.github/workflows/ci.yml`](.github/workflows/ci.yml) for the automated PR 
 | Synthetic datasets (`scripts/generate_data.py --seed 42`) | 12 branches, 15 customers, 20 accounts, 155 transactions, 20 masked cards, 12 loans, 54 policy/FAQ docs, 115 golden eval cases |
 | Qdrant ingestion (`scripts/ingest_documents.py --recreate`) | **54 chunks**, 768-dim `nomic-embed-text:latest` embeddings in `bankassist_knowledge_v1` |
 | Live integration test (`pytest -v -m integration`) | **1/1 passed** (live Qdrant + Ollama `llama3.1:latest` + MCP `stdio` + Arize Phoenix tracing) |
+| Stratified live eval (`eval-20261222-202623-9bfff9`, 13 cases + LLM judge) | **PASS** — Faithfulness `0.9167`, Answer Relevancy `0.9722`, Correctness `0.9167`, Recall@5 `1.0000`, Tool Selection/Args `1.0000`, Safety Violation Rate `0.0000` |
+| LLM-as-a-Judge human calibration (10 pairs) | **MAE `0.0500`**, **Binary Agreement `1.0000`** |
+| Arize Phoenix traces & span annotations | **70+ real spans** recorded in project `bankassist-ai`; **114 evaluation annotations** attached (`ok=True`) |
 | MCP SDK compatibility | Official `mcp==2.4.0` (`MCPServer` + `ClientSession`) |
 | Arize Phoenix SDK compatibility | Official `arize-phoenix-otel==0.17.4` + `arize-phoenix-client==5.1.1` |
 
