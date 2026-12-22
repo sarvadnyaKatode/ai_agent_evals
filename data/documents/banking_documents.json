@@ -1,0 +1,542 @@
+[
+  {
+    "document_id": "POL-SAV-001",
+    "title": "Savings Account Minimum Balance Policy",
+    "category": "savings_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank Standard Savings Accounts require a Monthly Average Balance (MAB) of ₹5,000 in metro/urban branches and ₹2,500 in rural branches. Senior Citizen Savings Accounts and Basic Savings Bank Deposit (BSBD) Accounts have a ₹0 minimum balance requirement. Preferred Savings Accounts require ₹25,000 MAB.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-SAV-002",
+    "title": "Savings Account Interest Rates",
+    "category": "savings_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank pays annual interest of 3.25% p.a. on daily balances up to ₹1,00,000, 4.00% p.a. on incremental balances above ₹1,00,000 up to ₹10,00,000, and 4.50% p.a. on incremental balances above ₹10,00,000. Interest is calculated daily and credited quarterly on March 31, June 30, September 30, and December 31.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-SAV-003",
+    "title": "How to Open a Savings Account",
+    "category": "savings_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] To open a DemoBank Savings Account: 1) Apply online via DemoBank Mobile App or visit any branch. 2) Submit PAN card, Aadhaar (or passport/voter ID) for KYC, and a live selfie for Video KYC. 3) Choose account variant (Standard, Senior Citizen, Preferred, or BSBD). Digital Video KYC accounts activate within 24 working hours.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-SAV-004",
+    "title": "Minimum Balance Shortfall Penalty Charges",
+    "category": "charges",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] If a Standard Savings Account fails to maintain the ₹5,000 MAB, shortfall charges apply: shortfall up to 25% incurs ₹100 + GST; shortfall between 25% and 50% incurs ₹250 + GST; shortfall above 50% incurs ₹450 + GST per month. Charges are capped at ₹450 + GST per month. Zero-balance, Salary, and Senior Citizen accounts are exempt.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-SAV-005",
+    "title": "Dormant and Inactive Savings Accounts",
+    "category": "savings_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] A DemoBank Savings Account with no customer-induced transactions for 12 months is marked Inactive, and after 24 months it becomes Dormant. Reactivation requires submitting fresh KYC documents and one verified customer-initiated transaction at a branch or via Video KYC. DemoBank charges ₹0 fee for dormancy reactivation.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CUR-001",
+    "title": "Current Account Overview and Eligibility",
+    "category": "current_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank Current Accounts serve businesses, sole proprietors, partnerships, LLPs, and private limited companies. They earn 0% interest and offer high transaction limits, bulk NEFT/RTGS uploads, and multi-user Maker-Checker access.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CUR-002",
+    "title": "Current Account Minimum Balance Requirement",
+    "category": "current_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Standard Current Accounts require a Monthly Average Balance (MAB) of ₹25,000. Business Current Plus accounts require ₹1,00,000 MAB. Falling below the ₹25,000 MAB incurs a flat non-maintenance fee of ₹600 + GST per month for Standard Current Accounts.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-CUR-003",
+    "title": "Documents Required to Open a Current Account",
+    "category": "current_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] To open a Current Account, submit: 1) Entity proof (GST certificate, Certificate of Incorporation, or Shop & Establishment license). 2) Entity PAN card. 3) KYC documents (ID + address proof) of proprietors, partners, or authorized directors. 4) Board resolution or partnership deed. 5) Recent passport-size photographs.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CUR-004",
+    "title": "Current Account Cash Deposit Limits",
+    "category": "current_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Standard Current Accounts include free cash deposits up to ₹2,00,000 per month at home or non-home branches. Deposits exceeding the free limit are charged ₹3.50 per ₹1,000 (minimum ₹50 + GST per transaction).",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-SAL-001",
+    "title": "Salary Account Benefits and Zero Balance",
+    "category": "savings_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank Salary Accounts have a ₹0 minimum balance requirement as long as at least one salary credit occurs within 3 consecutive months. If no salary is credited for 3 consecutive months, the account automatically converts to a Standard Savings Account subject to ₹5,000 MAB.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-SAL-002",
+    "title": "Salary Account Overdraft Eligibility",
+    "category": "savings_account",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Salaried customers maintaining an active DemoBank Salary Account for at least 6 months with net monthly salary ≥ ₹30,000 may apply for a simulated salary overdraft up to 2x net monthly salary (capped at ₹2,00,000) subject to internal credit assessment.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-UPI-001",
+    "title": "UPI Daily Transaction Limits",
+    "category": "upi",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank standard UPI daily transfer limit is ₹1,00,000 per 24 hours across up to 20 transactions. For specific categories—capital markets, education fees, and hospital/medical payments—the enhanced limit is ₹2,00,000 per day. Newly registered UPI handles have a cooling-off cap of ₹5,000 during the first 24 hours.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-UPI-002",
+    "title": "Standard UPI Fee Schedule",
+    "category": "upi",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Person-to-Person (P2P) UPI transfers and standard bank-account-linked Person-to-Merchant (P2M) UPI payments carry ₹0 transaction fee on DemoBank. There is no annual fee for creating or maintaining a UPI ID.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-UPI-003",
+    "title": "UPI on Credit Line Convenience Fee",
+    "category": "upi",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Unlike standard bank-linked UPI (₹0 fee), merchant payments executed via UPI-on-Credit-Line above ₹2,000 attract a synthetic convenience fee of ₹18.00 per transaction (including GST). Transactions of ₹2,000 or less via UPI-on-Credit-Line carry ₹0 fee. If you see an ₹18.00 fee on a standard savings-bank UPI transaction, raise a fee_waiver service request immediately.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-UPI-004",
+    "title": "UPI Failed Transaction Auto-Reversal Timeline",
+    "category": "upi",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] If your account is debited for a failed UPI transaction, DemoBank initiates automatic reversal within T+1 working day (for P2P) and up to T+5 working days (for certain P2M merchant settlements). If the refund is not credited after T+1 (P2P) or T+5 (P2M), create a transaction_dispute service request with the transaction reference number.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-UPI-005",
+    "title": "How to Reset UPI PIN Safely",
+    "category": "upi",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Reset your UPI PIN directly inside the DemoBank Mobile App under UPI Settings > Manage Account > Reset PIN using the last 6 digits and expiry date of your debit card plus OTP. Never share your UPI PIN, OTP, or debit card details with anyone, including callers claiming to be bank staff.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-UPI-006",
+    "title": "How to Report Unauthorized UPI Transactions",
+    "category": "disputes",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Report unauthorized UPI transactions within 3 days to qualify for DemoBank's zero-liability review policy (subject to investigation confirming no customer negligence). Submit a transaction_dispute ticket with the transaction_id and reference_number. Remember: BankAssist AI cannot block accounts or reverse funds automatically.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-TRF-001",
+    "title": "NEFT Timings, Limits, and Charges",
+    "category": "fund_transfers",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] NEFT (National Electronic Funds Transfer) is available 24x7x365 in half-hourly settlement batches. There is no minimum or maximum transfer limit for retail customers via online banking (₹10,00,000 per day default self-set online cap). Online NEFT transfers via Net Banking and Mobile Banking cost ₹0. Branch-initiated NEFT carries ₹2.50 to ₹25 + GST depending on amount.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-TRF-002",
+    "title": "RTGS Minimum Amount, Timings, and Charges",
+    "category": "fund_transfers",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] RTGS (Real-Time Gross Settlement) is available 24x7x365 for high-value transfers. The minimum RTGS transfer amount is ₹2,00,000; there is no upper ceiling defined by the bank at branch level (default online self-limit is ₹25,00,000/day). Online RTGS is ₹0 fee. Branch RTGS costs ₹24.50 + GST (₹2L–₹5L) or ₹49.50 + GST (above ₹5L).",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-TRF-003",
+    "title": "IMPS Limits and Slab Fee Schedule",
+    "category": "fund_transfers",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] IMPS (Immediate Payment Service) operates 24x7x365 with a maximum limit of ₹5,00,000 per day per customer. Fee schedule (online): ₹0 up to ₹1,000; ₹2.50 + GST (₹2.95) for ₹1,001 to ₹25,000; ₹5.00 + GST (₹5.90) for ₹25,001 to ₹1,00,000; ₹15.00 + GST (₹17.70) for ₹1,00,001 to ₹5,00,000. Preferred segment customers receive 10 free IMPS transfers per month.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-TRF-004",
+    "title": "Difference Between UPI, IMPS, NEFT, and RTGS",
+    "category": "fund_transfers",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Quick comparison: UPI — instant, ₹1L/day standard, ₹0 fee (bank-linked). IMPS — instant 24x7, up to ₹5L/day, small slab fee above ₹1,000. NEFT — 24x7 half-hourly batch, no minimum, ₹0 online. RTGS — real-time gross settlement 24x7, minimum ₹2,00,000, ₹0 online.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-TRF-005",
+    "title": "Failed NEFT or IMPS Transfer Resolution",
+    "category": "fund_transfers",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] If an NEFT transfer cannot be credited to the beneficiary, it is returned within 2 working hours of batch settlement. For failed IMPS transfers where funds were debited, auto-reversal takes up to T+1 working day. Keep the reference_number handy when checking status or opening a service request.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-TRF-006",
+    "title": "Beneficiary Cooling-Off Period",
+    "category": "fund_transfers",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Newly added NEFT/RTGS/IMPS beneficiaries have a 30-minute activation cooling-off period, and transfers to a new beneficiary are capped at ₹50,000 during the first 24 hours as an anti-fraud measure.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-DEB-001",
+    "title": "Debit Card Annual Fees and Issuance",
+    "category": "debit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Classic Debit Card annual fee: ₹200 + GST (₹0 for Salary and Senior Citizen accounts). Platinum Debit Card annual fee: ₹500 + GST (waived for Preferred segment customers). Replacement of lost/damaged card costs ₹200 + GST.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-DEB-002",
+    "title": "Debit Card Daily ATM and POS Limits",
+    "category": "debit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Classic Debit Card limits: ₹50,000/day ATM withdrawal and ₹1,00,000/day POS/e-commerce. Platinum Debit Card limits: ₹1,00,000/day ATM and ₹2,50,000/day POS/e-commerce. Contactless (tap-and-pay) limit without PIN is ₹5,000 per transaction.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-DEB-003",
+    "title": "ATM Cash Not Dispensed but Account Debited",
+    "category": "disputes",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] If cash was not dispensed at an ATM but your account was debited, DemoBank reverses the amount automatically within T+5 working days. If not credited after 5 working days, raise a transaction_dispute ticket to claim eligible compensation of ₹100 per day of delay beyond T+5 under the synthetic SLA.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-DEB-004",
+    "title": "How to Activate or Enable International Usage on Debit Card",
+    "category": "debit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Activate your new debit card or toggle international/online/contactless usage inside the DemoBank Mobile App under Cards > Card Controls. International usage is disabled by default for security and incurs a 3.5% + GST foreign currency markup on overseas spends.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-DEB-005",
+    "title": "Temporary Card Block and Lost Card Procedure",
+    "category": "debit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Customers can check card status via BankAssist AI, but for security, actual card blocking or hotlisting must be performed by the authenticated customer inside the DemoBank Mobile App (Cards > Freeze/Block), Net Banking, or via the 24x7 helpline. Permanent hotlisting triggers issuance of a new card number.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CRD-001",
+    "title": "Credit Card Annual Fees and Waiver Criteria",
+    "category": "credit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank Everyday Credit Card: ₹500 + GST annual fee (waived on annual spend ≥ ₹1,00,000). DemoBank Rewards Signature Card: ₹1,500 + GST annual fee (waived on annual spend ≥ ₹3,00,000). Joining fee matches the first-year annual fee unless a promotional waiver applies.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CRD-002",
+    "title": "Credit Card Interest Rate and Grace Period",
+    "category": "credit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank credit cards offer an interest-free grace period of up to 48 days on retail purchases when the previous Total Amount Due is paid in full by the due date. Revolving credit (paying only Minimum Amount Due) attracts a finance charge of 3.25% per month (39% p.a.). Cash advances accrue interest from day one plus a 2.5% fee (min ₹500).",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CRD-003",
+    "title": "Credit Card Late Payment Fee Schedule",
+    "category": "charges",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Late payment fees apply if the Minimum Amount Due is not received within 3 days after the payment due date: ₹0 for dues under ₹500; ₹300 for ₹500–₹5,000; ₹750 for ₹5,001–₹20,000; ₹1,200 + GST for dues above ₹20,000.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-CRD-004",
+    "title": "Credit Card Reward Points and Redemption",
+    "category": "credit_cards",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Everyday Card earns 1 reward point per ₹150 spent; Signature Card earns 4 reward points per ₹150 spent on dining/travel and 2 points elsewhere. 1 reward point = ₹0.25 toward statement credit or catalog vouchers. Points expire 24 months after the month of earning.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-CRD-005",
+    "title": "How to Dispute a Credit Card Charge",
+    "category": "disputes",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] If you notice an unrecognized credit card charge, raise a dispute within 30 days of the statement date via Net Banking or by creating a transaction_dispute service request. Provisional credit evaluation completes within 10 working days and final resolution typically takes up to 45 days.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-LN-001",
+    "title": "Personal Loan Eligibility and Interest Rates",
+    "category": "loans",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Personal Loan eligibility: Age 21–60 (salaried) or 25–65 (self-employed), minimum net monthly income ₹25,000, minimum credit score 700, and 1 year of employment stability. Loan amount: ₹50,000 to ₹25,00,000. Tenure: 12 to 60 months. Indicative synthetic interest rates: 10.75% to 15.50% p.a. Processing fee: 1.5% + GST (max ₹15,000).",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-LN-002",
+    "title": "Home Loan Eligibility and Interest Rates",
+    "category": "loans",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Home Loan eligibility: Age 21–65 (at maturity), minimum income ₹35,000/month, credit score ≥ 700. Financing up to 85% of property value (up to ₹75L) or 75% above ₹75L. Tenure: up to 300 months (25 years). Indicative floating interest rates: 8.50% to 9.75% p.a. Zero prepayment penalty on floating-rate individual home loans.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-LN-003",
+    "title": "Auto Loan Eligibility and Interest Rates",
+    "category": "loans",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Auto Loan eligibility: Age 21–65, minimum monthly income ₹25,000, credit score ≥ 680. Up to 90% on-road financing for new cars. Tenure: 12 to 84 months. Indicative interest rates: 8.95% to 11.25% p.a. Processing fee: 0.50% + GST.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-LN-004",
+    "title": "Education Loan Eligibility and Terms",
+    "category": "loans",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Education Loans cover tuition, hostel, and books for recognized domestic and overseas institutions. Amounts up to ₹7,50,000 require no collateral; above ₹7,50,000 requires tangible collateral. Moratorium period: course duration + 6 months. Indicative interest rates: 9.25% to 11.50% p.a.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-LN-005",
+    "title": "Documents Required for Personal and Home Loans",
+    "category": "loans",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Personal Loan docs: PAN, Aadhaar/address proof, latest 3 months salary slips, 6 months bank statements, Form 16. Home Loan docs: all Personal Loan docs plus sale agreement, approved building plan, title chain deed (13 years), and property valuation report. Education Loan docs: admission letter, fee structure, academic transcripts, and co-applicant income proof.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-LN-006",
+    "title": "Loan Application Status Stages Explained",
+    "category": "loans",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank loan statuses progress as: submitted (received, awaiting initial check) -> document_pending (additional paperwork required from applicant) -> under_review (credit & legal verification) -> approved (sanction letter issued) -> disbursed (funds transferred). Rejected applications include a cooling-off period of 90 days before reapplication.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-LN-007",
+    "title": "Loan Foreclosure and Prepayment Charges",
+    "category": "charges",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Floating-rate Home Loans for individuals have ₹0 foreclosure/prepayment penalty. Personal Loans and Auto Loans allow part-prepayment after 12 EMIs with a synthetic foreclosure charge of 2% + GST on the remaining principal.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-KYC-001",
+    "title": "KYC Requirements and Acceptable Documents",
+    "category": "kyc",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Mandatory KYC documents include: Proof of Identity (PAN card mandatory for accounts above basic limits) and one Officially Valid Document (Aadhaar, Passport, Driving License, or Voter ID) for Proof of Address. Live photograph or Video KYC verification is required for digital onboarding.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-KYC-002",
+    "title": "Periodic Re-KYC Frequency by Risk Category",
+    "category": "kyc",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank requires periodic Re-KYC updates every 10 years for low-risk customers, every 8 years for medium-risk customers, and every 2 years for high-risk customers. Customers with pending_rekyc status receive 30 days' advance reminders before partial debit restrictions apply.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-KYC-003",
+    "title": "Incomplete KYC Account Restrictions",
+    "category": "kyc",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Accounts with incomplete KYC are marked restricted: inbound credits may be allowed up to ₹50,000, while outbound debit transactions, card issuance, and online transfers remain paused until KYC documents are verified via Video KYC or at a branch.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-KYC-004",
+    "title": "How to Update Address or Name After KYC",
+    "category": "kyc",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Address updates with Aadhaar e-KYC can be completed online in the Mobile App under Profile > Update KYC. Name changes require visiting a retail branch with Gazette notification or marriage certificate plus updated PAN and ID proof.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-DIG-001",
+    "title": "Net Banking Registration and Password Reset",
+    "category": "digital_banking",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Register for DemoBank Net Banking using your customer_id, registered mobile OTP, and debit card verification. To reset a forgotten password, click 'Forgot Password', authenticate via OTP + debit card PIN, and create a 12+ character passphrase. Accounts lock automatically for 30 minutes after 3 consecutive failed login attempts.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-DIG-002",
+    "title": "Mobile Banking App Features and Device Binding",
+    "category": "digital_banking",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] The DemoBank Mobile App supports biometric login, SIM-bound device verification, UPI payments, IMPS/NEFT/RTGS transfers, card controls, FD booking, and service ticket tracking. Only one primary mobile device can be bound per customer_id at a time.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-DIG-003",
+    "title": "Daily Online Banking Transfer Limits",
+    "category": "digital_banking",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Default daily cumulative Net Banking / Mobile Banking transfer limits: Standard Savings ₹5,00,000/day; Preferred Savings ₹10,00,000/day; Standard Current ₹25,00,000/day. Customers can lower limits anytime inside Security Settings.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-DIG-004",
+    "title": "Downloading Account Statements and Interest Certificates",
+    "category": "digital_banking",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Download PDF/CSV statements for up to 3 years directly from Net Banking > Statements or the Mobile App. Annual Interest Certificates for tax filing are generated automatically each April under Tax Services. Statements emailed to your registered example.com address are password-protected.",
+    "source_type": "procedure",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-DIG-005",
+    "title": "Phishing and Digital Banking Safety Guidelines",
+    "category": "digital_banking",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank will NEVER ask for your password, OTP, CVV, full card number, or UPI PIN via phone, SMS, email, or chat. Always verify URLs, enable transaction alerts, and never install remote-access apps requested by callers.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CHG-001",
+    "title": "Cheque Return and ECS Bounce Charges",
+    "category": "charges",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Outward cheque return fee: ₹150 + GST. Inward cheque return due to insufficient funds: ₹500 + GST per instance. NACH/ECS auto-debit mandate bounce due to insufficient funds: ₹350 + GST per bounce.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CHG-002",
+    "title": "SMS Alerts, Duplicate Statement, and Misc Fees",
+    "category": "charges",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Mandatory regulatory email and SMS transaction alerts are ₹0 (free). Duplicate physical passbook issuance costs ₹100 + GST. Branch-issued stamped physical duplicate statement costs ₹100 + GST per copy; digital PDF statements are ₹0.",
+    "source_type": "fee_schedule",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CMP-001",
+    "title": "Grievance Redressal Escalation Matrix",
+    "category": "disputes",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Level 1: Raise a service request via BankAssist AI, Mobile App, or branch (SLA: acknowledgment immediately, resolution within 5 working days). Level 2: Nodal Officer escalation if unresolved after 7 working days (resolution within 10 working days). Level 3: Principal Grievance Officer / Demo Regulatory Ombudsman (synthetic demo process).",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "FAQ-CMP-002",
+    "title": "Service Request Priority Levels and SLAs",
+    "category": "disputes",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] DemoBank service request SLAs: urgent (unauthorized activity / critical access) — 24 hours; high (failed high-value transfers / fee disputes) — 2 working days; medium (general disputes / KYC / card inquiries) — 5 working days; low (information requests / statement copies) — 7 working days.",
+    "source_type": "faq",
+    "is_synthetic_demo": true
+  },
+  {
+    "document_id": "POL-CMP-003",
+    "title": "Fee Waiver Request Policy",
+    "category": "disputes",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "content": "[SYNTHETIC DEMO POLICY] Customers may request a one-time goodwill waiver of a single minimum-balance shortfall or late-payment fee once every 12 months if the account has an otherwise clean 6-month history. Submit a fee_waiver service request with the transaction_id and explanation for review by a human agent.",
+    "source_type": "policy",
+    "is_synthetic_demo": true
+  }
+]

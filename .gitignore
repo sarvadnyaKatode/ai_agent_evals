@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Environment
+.env
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Runtime outputs & local state
+data/qdrant_storage/
+data/phoenix_data/
+data/eval_results/*.json
+data/eval_results/*.jsonl
+data/eval_results/*.md
+!data/eval_results/sample_evaluation_report.md
+data/runtime/
+*.log
+*.db
+*.sqlite3

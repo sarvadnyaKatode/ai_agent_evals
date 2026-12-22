@@ -1,0 +1,222 @@
+[
+  {
+    "account_id": "ACC-2001",
+    "customer_id": "CUST-1001",
+    "account_type": "savings",
+    "balance": 45250.75,
+    "available_balance": 44250.75,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2021-03-06"
+  },
+  {
+    "account_id": "ACC-3001",
+    "customer_id": "CUST-1001",
+    "account_type": "current",
+    "balance": 71562.74,
+    "available_balance": 30625.7,
+    "minimum_balance": 25000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-01-10"
+  },
+  {
+    "account_id": "ACC-2002",
+    "customer_id": "CUST-1002",
+    "account_type": "savings",
+    "balance": 128400.5,
+    "available_balance": 128400.5,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2022-05-07"
+  },
+  {
+    "account_id": "ACC-3002",
+    "customer_id": "CUST-1002",
+    "account_type": "current",
+    "balance": 71319.49,
+    "available_balance": 52714.09,
+    "minimum_balance": 25000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-02-10"
+  },
+  {
+    "account_id": "ACC-2003",
+    "customer_id": "CUST-1003",
+    "account_type": "current",
+    "balance": 540200.0,
+    "available_balance": 535200.0,
+    "minimum_balance": 25000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-07-08"
+  },
+  {
+    "account_id": "ACC-3003",
+    "customer_id": "CUST-1003",
+    "account_type": "savings",
+    "balance": 94747.89,
+    "available_balance": 63392.43,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-03-10"
+  },
+  {
+    "account_id": "ACC-2004",
+    "customer_id": "CUST-1004",
+    "account_type": "salary",
+    "balance": 167559.86,
+    "available_balance": 167559.86,
+    "minimum_balance": 0.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2024-09-09"
+  },
+  {
+    "account_id": "ACC-3004",
+    "customer_id": "CUST-1004",
+    "account_type": "savings",
+    "balance": 76341.68,
+    "available_balance": 54934.5,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-04-10"
+  },
+  {
+    "account_id": "ACC-2005",
+    "customer_id": "CUST-1005",
+    "account_type": "savings",
+    "balance": 87547.88,
+    "available_balance": 87547.88,
+    "minimum_balance": 0.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2020-11-10"
+  },
+  {
+    "account_id": "ACC-3005",
+    "customer_id": "CUST-1005",
+    "account_type": "current",
+    "balance": 33288.24,
+    "available_balance": 93953.36,
+    "minimum_balance": 25000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-05-10"
+  },
+  {
+    "account_id": "ACC-2006",
+    "customer_id": "CUST-1006",
+    "account_type": "savings",
+    "balance": 65364.72,
+    "available_balance": 64864.72,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2021-01-11"
+  },
+  {
+    "account_id": "ACC-2007",
+    "customer_id": "CUST-1007",
+    "account_type": "current",
+    "balance": 46152.23,
+    "available_balance": 45152.23,
+    "minimum_balance": 25000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2022-03-12"
+  },
+  {
+    "account_id": "ACC-2008",
+    "customer_id": "CUST-1008",
+    "account_type": "savings",
+    "balance": 71190.22,
+    "available_balance": 71190.22,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "restricted",
+    "opening_date": "2023-05-13"
+  },
+  {
+    "account_id": "ACC-2009",
+    "customer_id": "CUST-1009",
+    "account_type": "salary",
+    "balance": 112715.11,
+    "available_balance": 112215.11,
+    "minimum_balance": 0.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2024-07-14"
+  },
+  {
+    "account_id": "ACC-2010",
+    "customer_id": "CUST-1010",
+    "account_type": "savings",
+    "balance": 89880.82,
+    "available_balance": 88880.82,
+    "minimum_balance": 0.0,
+    "currency": "INR",
+    "account_status": "dormant",
+    "opening_date": "2020-09-15"
+  },
+  {
+    "account_id": "ACC-2011",
+    "customer_id": "CUST-1011",
+    "account_type": "savings",
+    "balance": 3200.0,
+    "available_balance": 3200.0,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2021-11-16"
+  },
+  {
+    "account_id": "ACC-2012",
+    "customer_id": "CUST-1012",
+    "account_type": "current",
+    "balance": 52088.67,
+    "available_balance": 52088.67,
+    "minimum_balance": 25000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2022-01-17"
+  },
+  {
+    "account_id": "ACC-2013",
+    "customer_id": "CUST-1013",
+    "account_type": "savings",
+    "balance": 56969.22,
+    "available_balance": 56969.22,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2023-03-18"
+  },
+  {
+    "account_id": "ACC-2014",
+    "customer_id": "CUST-1014",
+    "account_type": "salary",
+    "balance": 25922.08,
+    "available_balance": 25922.08,
+    "minimum_balance": 0.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2024-05-19"
+  },
+  {
+    "account_id": "ACC-2015",
+    "customer_id": "CUST-1015",
+    "account_type": "savings",
+    "balance": 168988.27,
+    "available_balance": 168488.27,
+    "minimum_balance": 5000.0,
+    "currency": "INR",
+    "account_status": "active",
+    "opening_date": "2020-07-20"
+  }
+]

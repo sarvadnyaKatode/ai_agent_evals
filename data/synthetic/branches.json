@@ -1,0 +1,207 @@
+[
+  {
+    "branch_id": "BR-MUM-001",
+    "branch_name": "DemoBank Nariman Point Flagship",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "101 Fictional Plaza, Nariman Point, Mumbai 400021",
+    "ifsc_code": "DEMO0001001",
+    "branch_type": "retail",
+    "phone": "+91-22-0000-1001",
+    "working_hours": "Mon-Fri 09:30-16:30, 1st/3rd/5th Sat 09:30-13:00",
+    "services": [
+      "Savings",
+      "Current",
+      "Loans",
+      "Locker",
+      "KYC",
+      "Forex"
+    ]
+  },
+  {
+    "branch_id": "BR-MUM-002",
+    "branch_name": "DemoBank BKC Corporate Hub",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "42 Example Tower, Bandra Kurla Complex, Mumbai 400051",
+    "ifsc_code": "DEMO0001002",
+    "branch_type": "corporate",
+    "phone": "+91-22-0000-1002",
+    "working_hours": "Mon-Fri 09:00-18:00",
+    "services": [
+      "Corporate Accounts",
+      "RTGS Desk",
+      "Trade Finance",
+      "Loans"
+    ]
+  },
+  {
+    "branch_id": "BR-MUM-003",
+    "branch_name": "DemoBank Andheri Digital Hub",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "15 Sample Arcade, Andheri West, Mumbai 400053",
+    "ifsc_code": "DEMO0001003",
+    "branch_type": "digital_hub",
+    "phone": "+91-22-0000-1003",
+    "working_hours": "Mon-Sun 08:00-20:00",
+    "services": [
+      "Instant KYC",
+      "Card Printing",
+      "Digital Onboarding",
+      "Self-Service Kiosk"
+    ]
+  },
+  {
+    "branch_id": "BR-BLR-001",
+    "branch_name": "DemoBank Indiranagar Retail",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "88 Mock Avenue, 100 Feet Road, Bengaluru 560038",
+    "ifsc_code": "DEMO0002001",
+    "branch_type": "retail",
+    "phone": "+91-80-0000-2001",
+    "working_hours": "Mon-Fri 09:30-16:30, 1st/3rd/5th Sat 09:30-13:00",
+    "services": [
+      "Savings",
+      "Current",
+      "Loans",
+      "KYC",
+      "Card Support"
+    ]
+  },
+  {
+    "branch_id": "BR-BLR-002",
+    "branch_name": "DemoBank Whitefield Digital Hub",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "12 Placeholder Park, Whitefield, Bengaluru 560066",
+    "ifsc_code": "DEMO0002002",
+    "branch_type": "digital_hub",
+    "phone": "+91-80-0000-2002",
+    "working_hours": "Mon-Sun 08:00-20:00",
+    "services": [
+      "Video KYC",
+      "UPI Support",
+      "Instant Account Opening"
+    ]
+  },
+  {
+    "branch_id": "BR-DEL-001",
+    "branch_name": "DemoBank Connaught Place Retail",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "7 Synthetic Block, Connaught Place, New Delhi 110001",
+    "ifsc_code": "DEMO0003001",
+    "branch_type": "retail",
+    "phone": "+91-11-0000-3001",
+    "working_hours": "Mon-Fri 09:30-16:30, 1st/3rd/5th Sat 09:30-13:00",
+    "services": [
+      "Savings",
+      "Current",
+      "Locker",
+      "KYC",
+      "Home Loans"
+    ]
+  },
+  {
+    "branch_id": "BR-DEL-002",
+    "branch_name": "DemoBank Aerocity Corporate",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "5 Test Boulevard, Aerocity, New Delhi 110037",
+    "ifsc_code": "DEMO0003002",
+    "branch_type": "corporate",
+    "phone": "+91-11-0000-3002",
+    "working_hours": "Mon-Fri 09:00-18:00",
+    "services": [
+      "Corporate Banking",
+      "Bulk Payments",
+      "Treasury"
+    ]
+  },
+  {
+    "branch_id": "BR-PUN-001",
+    "branch_name": "DemoBank Shivajinagar Retail",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "address": "24 Demo Lane, Shivajinagar, Pune 411005",
+    "ifsc_code": "DEMO0004001",
+    "branch_type": "retail",
+    "phone": "+91-20-0000-4001",
+    "working_hours": "Mon-Fri 09:30-16:30, 1st/3rd/5th Sat 09:30-13:00",
+    "services": [
+      "Savings",
+      "Auto Loans",
+      "Education Loans",
+      "KYC"
+    ]
+  },
+  {
+    "branch_id": "BR-HYD-001",
+    "branch_name": "DemoBank HITEC City Digital Hub",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "address": "90 Fiction Square, HITEC City, Hyderabad 500081",
+    "ifsc_code": "DEMO0005001",
+    "branch_type": "digital_hub",
+    "phone": "+91-40-0000-5001",
+    "working_hours": "Mon-Sun 08:00-20:00",
+    "services": [
+      "Digital Onboarding",
+      "Card Support",
+      "Loans"
+    ]
+  },
+  {
+    "branch_id": "BR-CHE-001",
+    "branch_name": "DemoBank Anna Nagar Retail",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "address": "31 Example Street, Anna Nagar, Chennai 600040",
+    "ifsc_code": "DEMO0006001",
+    "branch_type": "retail",
+    "phone": "+91-44-0000-6001",
+    "working_hours": "Mon-Fri 09:30-16:30, 1st/3rd/5th Sat 09:30-13:00",
+    "services": [
+      "Savings",
+      "Current",
+      "Locker",
+      "KYC"
+    ]
+  },
+  {
+    "branch_id": "BR-KOL-001",
+    "branch_name": "DemoBank Park Street Retail",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "address": "18 Sample Row, Park Street, Kolkata 700016",
+    "ifsc_code": "DEMO0007001",
+    "branch_type": "retail",
+    "phone": "+91-33-0000-7001",
+    "working_hours": "Mon-Fri 09:30-16:30, 1st/3rd/5th Sat 09:30-13:00",
+    "services": [
+      "Savings",
+      "Current",
+      "Senior Citizen Desk",
+      "KYC"
+    ]
+  },
+  {
+    "branch_id": "BR-NSK-001",
+    "branch_name": "DemoBank Igatpuri Rural",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "address": "3 Fictional Road, Igatpuri, Nashik 422403",
+    "ifsc_code": "DEMO0008001",
+    "branch_type": "rural",
+    "phone": "+91-253-000-8001",
+    "working_hours": "Mon-Fri 10:00-16:00",
+    "services": [
+      "Basic Savings",
+      "KYC",
+      "Micro-Deposit",
+      "Cash Desk"
+    ]
+  }
+]

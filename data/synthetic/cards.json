@@ -1,0 +1,202 @@
+[
+  {
+    "card_id": "CARD-5001",
+    "customer_id": "CUST-1001",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1017",
+    "expiry_date": "02/29",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5002",
+    "customer_id": "CUST-1001",
+    "card_type": "credit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-4023",
+    "expiry_date": "06/29",
+    "daily_limit": 75000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5003",
+    "customer_id": "CUST-1002",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1034",
+    "expiry_date": "03/30",
+    "daily_limit": 100000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5004",
+    "customer_id": "CUST-1002",
+    "card_type": "credit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-4046",
+    "expiry_date": "07/29",
+    "daily_limit": 150000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5005",
+    "customer_id": "CUST-1003",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1051",
+    "expiry_date": "04/28",
+    "daily_limit": 100000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5006",
+    "customer_id": "CUST-1003",
+    "card_type": "credit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-4069",
+    "expiry_date": "08/29",
+    "daily_limit": 75000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5007",
+    "customer_id": "CUST-1004",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1068",
+    "expiry_date": "05/29",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5008",
+    "customer_id": "CUST-1004",
+    "card_type": "credit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-4092",
+    "expiry_date": "09/29",
+    "daily_limit": 75000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5009",
+    "customer_id": "CUST-1005",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1085",
+    "expiry_date": "06/30",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5010",
+    "customer_id": "CUST-1005",
+    "card_type": "credit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-4115",
+    "expiry_date": "10/29",
+    "daily_limit": 75000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5011",
+    "customer_id": "CUST-1006",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1102",
+    "expiry_date": "07/28",
+    "daily_limit": 100000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5012",
+    "customer_id": "CUST-1007",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1119",
+    "expiry_date": "08/29",
+    "daily_limit": 100000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5013",
+    "customer_id": "CUST-1008",
+    "card_type": "debit",
+    "card_status": "blocked_temporary",
+    "masked_card_number": "****-****-****-1136",
+    "expiry_date": "09/30",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5014",
+    "customer_id": "CUST-1009",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1153",
+    "expiry_date": "10/28",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5015",
+    "customer_id": "CUST-1010",
+    "card_type": "debit",
+    "card_status": "inactive",
+    "masked_card_number": "****-****-****-1170",
+    "expiry_date": "11/29",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5016",
+    "customer_id": "CUST-1011",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1187",
+    "expiry_date": "12/30",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5017",
+    "customer_id": "CUST-1012",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1204",
+    "expiry_date": "01/28",
+    "daily_limit": 100000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5018",
+    "customer_id": "CUST-1013",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1221",
+    "expiry_date": "02/29",
+    "daily_limit": 100000.0,
+    "international_enabled": true
+  },
+  {
+    "card_id": "CARD-5019",
+    "customer_id": "CUST-1014",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1238",
+    "expiry_date": "03/30",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  },
+  {
+    "card_id": "CARD-5020",
+    "customer_id": "CUST-1015",
+    "card_type": "debit",
+    "card_status": "active",
+    "masked_card_number": "****-****-****-1255",
+    "expiry_date": "04/28",
+    "daily_limit": 50000.0,
+    "international_enabled": false
+  }
+]

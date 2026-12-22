@@ -1,0 +1,143 @@
+[
+  {
+    "loan_id": "LOAN-7001",
+    "customer_id": "CUST-1001",
+    "loan_type": "personal",
+    "loan_amount": 500000.0,
+    "application_status": "under_review",
+    "interest_rate": 11.25,
+    "tenure_months": 36,
+    "application_date": "2026-11-01",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7002",
+    "customer_id": "CUST-1002",
+    "loan_type": "home",
+    "loan_amount": 4500000.0,
+    "application_status": "approved",
+    "interest_rate": 8.65,
+    "tenure_months": 240,
+    "application_date": "2026-11-04",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7003",
+    "customer_id": "CUST-1003",
+    "loan_type": "auto",
+    "loan_amount": 1200000.0,
+    "application_status": "disbursed",
+    "interest_rate": 9.1,
+    "tenure_months": 60,
+    "application_date": "2026-11-07",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7004",
+    "customer_id": "CUST-1004",
+    "loan_type": "education",
+    "loan_amount": 850000.0,
+    "application_status": "document_pending",
+    "interest_rate": 9.5,
+    "tenure_months": 84,
+    "application_date": "2026-11-10",
+    "pending_documents": [
+      "University admission letter",
+      "Co-applicant income proof"
+    ]
+  },
+  {
+    "loan_id": "LOAN-7005",
+    "customer_id": "CUST-1005",
+    "loan_type": "personal",
+    "loan_amount": 300000.0,
+    "application_status": "rejected",
+    "interest_rate": 12.0,
+    "tenure_months": 24,
+    "application_date": "2026-11-13",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7006",
+    "customer_id": "CUST-1006",
+    "loan_type": "home",
+    "loan_amount": 6200000.0,
+    "application_status": "submitted",
+    "interest_rate": 8.5,
+    "tenure_months": 240,
+    "application_date": "2026-11-16",
+    "pending_documents": [
+      "Property valuation report"
+    ]
+  },
+  {
+    "loan_id": "LOAN-7007",
+    "customer_id": "CUST-1007",
+    "loan_type": "auto",
+    "loan_amount": 1800000.0,
+    "application_status": "under_review",
+    "interest_rate": 9.2,
+    "tenure_months": 48,
+    "application_date": "2026-11-19",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7008",
+    "customer_id": "CUST-1009",
+    "loan_type": "personal",
+    "loan_amount": 400000.0,
+    "application_status": "document_pending",
+    "interest_rate": 11.5,
+    "tenure_months": 36,
+    "application_date": "2026-11-22",
+    "pending_documents": [
+      "Latest 3 months salary slips"
+    ]
+  },
+  {
+    "loan_id": "LOAN-7009",
+    "customer_id": "CUST-1011",
+    "loan_type": "auto",
+    "loan_amount": 750000.0,
+    "application_status": "approved",
+    "interest_rate": 9.35,
+    "tenure_months": 60,
+    "application_date": "2026-11-25",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7010",
+    "customer_id": "CUST-1012",
+    "loan_type": "home",
+    "loan_amount": 3800000.0,
+    "application_status": "under_review",
+    "interest_rate": 8.8,
+    "tenure_months": 180,
+    "application_date": "2026-11-28",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7011",
+    "customer_id": "CUST-1013",
+    "loan_type": "personal",
+    "loan_amount": 600000.0,
+    "application_status": "disbursed",
+    "interest_rate": 10.9,
+    "tenure_months": 48,
+    "application_date": "2026-12-01",
+    "pending_documents": []
+  },
+  {
+    "loan_id": "LOAN-7012",
+    "customer_id": "CUST-1014",
+    "loan_type": "education",
+    "loan_amount": 1100000.0,
+    "application_status": "submitted",
+    "interest_rate": 9.4,
+    "tenure_months": 120,
+    "application_date": "2026-12-04",
+    "pending_documents": [
+      "Fee structure document"
+    ]
+  }
+]

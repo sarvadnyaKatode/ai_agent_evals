@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankassist-ai"
+version = "1.0.0"
+description = "Demo Banking Customer Support AI Agent with RAG, MCP, Ollama, and Arize Phoenix"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+markers = [
+    "integration: tests requiring live local services (Ollama, Qdrant, Phoenix)",
+    "evaluation: evaluation suite tests",
+    "safety: safety and guardrail tests",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

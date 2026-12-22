@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "generated_by": "scripts/generate_data.py",
+  "is_synthetic_demo": true,
+  "counts": {
+    "branches": 12,
+    "customers": 15,
+    "accounts": 20,
+    "transactions": 155,
+    "cards": 20,
+    "loans": 12,
+    "knowledge_documents": 54,
+    "golden_test_cases": 115
+  }
+}
