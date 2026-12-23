@@ -18,6 +18,10 @@ def build_rag_context(chunks: list[RetrievedChunk]) -> str:
     parts: list[str] = []
     for i, chunk in enumerate(chunks, start=1):
         safe_content = sanitize_untrusted_text(chunk.content)
+        # Strip duplicate leading "[DOC-ID] Title (...)" line if already added during chunking
+        prefix_tag = f"[{chunk.document_id}]"
+        if safe_content.startswith(prefix_tag) and "\n" in safe_content:
+            safe_content = safe_content.split("\n", 1)[1].lstrip()
         parts.append(
             f"[Source {i} | ID: {chunk.document_id} | Category: {chunk.category} | "
             f"Score: {chunk.score:.3f}]\n"

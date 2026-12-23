@@ -17,7 +17,7 @@ from app.storage.telemetry_store import TelemetryStore
 
 
 class MockOllamaClient:
-    def __init__(self, chat_reply: str = "Standard Savings Account MAB is ₹5,000 [POL-SAV-001].") -> None:
+    def __init__(self, chat_reply: str | None = None) -> None:
         self.chat_model = "mock-chat"
         self.embed_model = "mock-embed"
         self.chat_reply = chat_reply
@@ -49,8 +49,16 @@ class MockOllamaClient:
         max_tokens: int | None = None,
     ) -> OllamaChatResult:
         self.calls.append(messages)
+        if self.chat_reply is not None:
+            reply = self.chat_reply
+        else:
+            last_user = messages[-1].get("content", "") if messages else ""
+            if "No sufficiently relevant policy documents were retrieved." in last_user:
+                reply = "Here is the simulated DemoBank account data returned by the authorized tool."
+            else:
+                reply = "Standard Savings Account MAB is ₹5,000 [POL-SAV-001]."
         return OllamaChatResult(
-            content=self.chat_reply,
+            content=reply,
             model=model or self.chat_model,
             prompt_tokens=120,
             completion_tokens=40,

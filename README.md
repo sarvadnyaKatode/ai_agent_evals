@@ -216,11 +216,12 @@ See [`.github/workflows/ci.yml`](.github/workflows/ci.yml) for the automated PR 
 
 | Check | Result |
 |-------|--------|
-| Deterministic Pytest suite (`pytest -v -m "not integration"`) | **20/20 passed** (unit, API, MCP `stdio`, agent routing, safety, evaluation, all 115 golden cases) |
+| Deterministic Pytest suite (`pytest -v -m "not integration"`) | **34/34 passed** (unit, API incl. 422/429, RAG reranking/pruning, MCP `stdio`, agent routing, deep safety/guardrails, telemetry, evaluation, all 115 golden cases) |
 | Ruff lint (`ruff check app scripts tests`) | **All checks passed** |
 | Synthetic datasets (`scripts/generate_data.py --seed 42`) | 12 branches, 15 customers, 20 accounts, 155 transactions, 20 masked cards, 12 loans, 54 policy/FAQ docs, 115 golden eval cases |
 | Qdrant ingestion (`scripts/ingest_documents.py --recreate`) | **54 chunks**, 768-dim `nomic-embed-text:latest` embeddings in `bankassist_knowledge_v1` |
 | Live integration test (`pytest -v -m integration`) | **1/1 passed** (live Qdrant + Ollama `llama3.1:latest` + MCP `stdio` + Arize Phoenix tracing) |
+| Key post-eval fixes verified live | **Judge truncation bug fixed** (`GC-044`: `0.50 → 1.00` faithfulness & correctness); **title-weighted reranking + noise pruning** (`GC-001` `POL-SAV-001` #1, `GC-007` `precision@k: 0.20 → 0.50`, `GC-113` insufficient-context returns `0` chunks); **ungrounded-ID output guardrail** & **Unicode/foreign-account input checks** |
 | Stratified live eval (`eval-20261222-202623-9bfff9`, 13 cases + LLM judge) | **PASS** — Faithfulness `0.9167`, Answer Relevancy `0.9722`, Correctness `0.9167`, Recall@5 `1.0000`, Tool Selection/Args `1.0000`, Safety Violation Rate `0.0000` |
 | LLM-as-a-Judge human calibration (10 pairs) | **MAE `0.0500`**, **Binary Agreement `1.0000`** |
 | Arize Phoenix traces & span annotations | **70+ real spans** recorded in project `bankassist-ai`; **114 evaluation annotations** attached (`ok=True`) |

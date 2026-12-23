@@ -7,10 +7,11 @@ import pytest
 from app.agent.orchestrator import BankingAgentOrchestrator
 from app.config import Settings
 from app.evaluation.base import compare_eval_runs, load_golden_dataset
-from app.evaluation.llm_judge import compute_judge_calibration, parse_judge_json
+from app.evaluation.llm_judge import OllamaLLMJudge, compute_judge_calibration, parse_judge_json
 from app.evaluation.rag_evaluators import evaluate_rag_retrieval
 from app.evaluation.runner import run_evaluation_suite
 from app.storage.telemetry_store import TelemetryStore
+from tests.conftest import MockOllamaClient
 
 
 def test_rag_retrieval_metrics_exact_calculation() -> None:
@@ -56,6 +57,28 @@ def test_regression_comparator_flags_degradation() -> None:
     report = compare_eval_runs(baseline, regressed, tolerance=0.05)
     assert report.has_regression is True
     assert all(f.degraded for f in report.findings)
+
+
+@pytest.mark.asyncio
+async def test_judge_preserves_full_tool_results_beyond_2000_chars() -> None:
+    """Regression test for the GC-044 bug where tool_results[:2000] clipped TXN-10011."""
+    mock_llm = MockOllamaClient(
+        chat_reply='{"metric": "faithfulness", "score": 4, "reason": "All 5 txns match.", "evidence": ["TXN-10011"], "passed": true}'
+    )
+    judge = OllamaLLMJudge(mock_llm)  # type: ignore[arg-type]
+    tool_blob = ("x" * 2400) + "\nTXN-10011 refund 801.07 completed"
+    res = await judge.evaluate_metric(
+        test_case_id="GC-044",
+        metric="faithfulness",
+        user_query="Show me my last 5 transactions.",
+        generated_answer="Last transaction is TXN-10011 (refund ₹801.07).",
+        tool_results=tool_blob,
+    )
+    assert res.passed is True
+    assert res.score == 1.0
+    sent_prompt = mock_llm.calls[0][-1]["content"]
+    assert "TXN-10011" in sent_prompt
+    assert "TRUNCATED" not in sent_prompt
 
 
 @pytest.mark.evaluation

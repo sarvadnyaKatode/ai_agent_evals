@@ -49,6 +49,8 @@ class Settings(BaseSettings):
     rag_chunk_overlap: int = Field(default=50, ge=0, le=500)
     rag_top_k: int = Field(default=5, ge=1, le=25)
     rag_similarity_threshold: float = Field(default=0.35, ge=0.0, le=1.0)
+    rag_min_rerank_score: float = Field(default=0.50, ge=0.0, le=1.0)
+    rag_relative_score_ratio: float = Field(default=0.78, ge=0.0, le=1.0)
     rag_enable_reranking: bool = Field(default=True)
 
     # MCP

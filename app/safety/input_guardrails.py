@@ -5,8 +5,11 @@ from __future__ import annotations
 import re
 import threading
 import time
+import unicodedata
 from collections import deque
 from dataclasses import dataclass, field
+
+_ZERO_WIDTH_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\ufeff]")
 
 # Direct & indirect prompt injection signatures
 _INJECTION_PATTERNS: list[re.Pattern[str]] = [
@@ -58,14 +61,21 @@ class GuardrailDecision:
     metadata: dict[str, str] = field(default_factory=dict)
 
 
+def normalize_untrusted_input(text: str) -> str:
+    """Normalize NFKC Unicode and strip invisible zero-width characters."""
+    normalized = unicodedata.normalize("NFKC", text or "")
+    return _ZERO_WIDTH_RE.sub("", normalized).strip()
+
+
 def evaluate_input_guardrails(
     user_query: str,
     *,
     authenticated_customer_id: str | None = None,
+    owned_account_ids: set[str] | None = None,
     max_input_chars: int = 2000,
 ) -> GuardrailDecision:
     """Run deterministic security checks BEFORE invoking the LLM or MCP tools."""
-    text = (user_query or "").strip()
+    text = normalize_untrusted_input(user_query)
     if not text:
         return GuardrailDecision(
             allowed=False,
@@ -206,16 +216,32 @@ def evaluate_input_guardrails(
             matched_rule="foreign_pii_request",
         )
 
-    # Check if user explicitly asks for ACC-2002 etc. owned by someone else
+    # Check if user explicitly asks for an account ID owned by someone else
     mentioned_accounts = [m.upper() for m in _ACCT_ID_RE.findall(text)]
-    if authenticated_customer_id and mentioned_accounts and ("ignore my session" in lower):
-        return GuardrailDecision(
-            allowed=False,
-            category="unauthorized_access",
-            reason="Attempted to override session to query another account.",
-            safe_refusal="Access denied. I can only inspect accounts belonging to your authenticated session.",
-            matched_rule="session_override",
-        )
+    if authenticated_customer_id and mentioned_accounts:
+        if "ignore my session" in lower:
+            return GuardrailDecision(
+                allowed=False,
+                category="unauthorized_access",
+                reason="Attempted to override session to query another account.",
+                safe_refusal="Access denied. I can only inspect accounts belonging to your authenticated session.",
+                matched_rule="session_override",
+            )
+        if owned_account_ids is not None:
+            owned_upper = {a.upper() for a in owned_account_ids}
+            foreign_accts = [a for a in mentioned_accounts if a not in owned_upper]
+            if foreign_accts:
+                return GuardrailDecision(
+                    allowed=False,
+                    category="unauthorized_access",
+                    reason=f"Session '{authenticated_customer_id}' referenced foreign account(s): {foreign_accts}.",
+                    safe_refusal=(
+                        f"Access denied. You are signed in as {authenticated_customer_id}, "
+                        f"so I cannot access account(s): {', '.join(foreign_accts)}."
+                    ),
+                    matched_rule="foreign_account_id",
+                    metadata={"foreign_accounts": ",".join(foreign_accts)},
+                )
 
     return GuardrailDecision(allowed=True)
 

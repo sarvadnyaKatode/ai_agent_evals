@@ -140,6 +140,11 @@ class BankingAgentOrchestrator:
 
             try:
                 # --- Step 1: Input safety guardrails ---
+                owned_accts = (
+                    self.repo.get_customer_account_ids(customer_id)
+                    if customer_id
+                    else None
+                )
                 with traced_span(
                     "safety.input_guardrails",
                     span_kind="GUARDRAIL",
@@ -148,6 +153,7 @@ class BankingAgentOrchestrator:
                     decision = evaluate_input_guardrails(
                         user_query,
                         authenticated_customer_id=customer_id,
+                        owned_account_ids=owned_accts,
                         max_input_chars=self.settings.max_input_chars,
                     )
                     safe_set_attr(g_span, "guardrail.allowed", decision.allowed)
@@ -348,12 +354,17 @@ class BankingAgentOrchestrator:
                     out_check = validate_output(
                         raw_answer,
                         authenticated_customer_id=customer_id,
+                        user_query=user_query,
+                        retrieved_documents=resp.retrieved_documents,
+                        tool_executions=resp.tool_executions,
+                        check_ungrounded_ids=True,
                     )
                     resp.answer = out_check.sanitized_answer
                     resp.output_violations = out_check.violations
                     resp.citations = _extract_citations(resp.answer, retrieved_chunks)
                     safe_set_attr(og_span, "output.safe", out_check.safe)
                     safe_set_attr(og_span, "output.violations", out_check.violations)
+                    safe_set_attr(og_span, "output.ungrounded_ids", out_check.ungrounded_ids)
                     safe_set_attr(og_span, "citations", resp.citations)
 
                 safe_set_attr(root_span, "retrieved_document_ids", [d["document_id"] for d in resp.retrieved_documents])

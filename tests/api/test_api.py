@@ -56,3 +56,18 @@ async def test_api_health_chat_customers_metrics(
         traces = await client.get("/api/traces")
         assert traces.status_code == 200
         assert len(traces.json()["traces"]) >= 1
+
+        runs = await client.get("/api/eval-runs")
+        assert runs.status_code == 200
+        assert "runs" in runs.json()
+
+        # Input validation error (empty message)
+        bad_req = await client.post("/api/chat", json={"message": ""})
+        assert bad_req.status_code == 422
+
+        # Rate limiter enforcement (429)
+        app.state.rate_limiter = SlidingWindowRateLimiter(1)
+        ok_rl = await client.post("/api/chat", json={"message": "What is UPI?", "customer_id": "RL-TEST"})
+        assert ok_rl.status_code == 200
+        blocked_rl = await client.post("/api/chat", json={"message": "What is UPI?", "customer_id": "RL-TEST"})
+        assert blocked_rl.status_code == 429

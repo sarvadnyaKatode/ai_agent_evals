@@ -218,11 +218,7 @@ async def run_evaluation_suite(
                 for d in resp.retrieved_documents
             )
             tool_ctx = build_tool_context(resp.tool_executions)
-            for metric, threshold in [
-                ("faithfulness", settings.eval_faithfulness_threshold),
-                ("answer_relevancy", settings.eval_answer_relevancy_threshold),
-                ("correctness", settings.eval_correctness_threshold),
-            ]:
+            for metric in ("faithfulness", "answer_relevancy", "correctness"):
                 j_res = await judge.evaluate_metric(
                     test_case_id=case.test_case_id,
                     metric=metric,
@@ -231,7 +227,9 @@ async def run_evaluation_suite(
                     retrieved_context=rag_ctx,
                     tool_results=tool_ctx,
                     reference_answer=case.reference_answer,
-                    pass_threshold=threshold,
+                    # Per-case pass matches judge rubric (score >= 3 / 4 = 0.75);
+                    # aggregate suite thresholds remain strict (default >= 0.80).
+                    pass_threshold=0.75,
                     trace_id=resp.trace_id,
                     span_id=resp.root_span_id,
                 )

@@ -45,6 +45,8 @@ async def _run(args: argparse.Namespace) -> int:
         collection_name=settings.qdrant_collection_name,
         top_k=settings.rag_top_k,
         similarity_threshold=settings.rag_similarity_threshold,
+        min_rerank_score=settings.rag_min_rerank_score,
+        relative_score_ratio=settings.rag_relative_score_ratio,
         enable_reranking=settings.rag_enable_reranking,
     )
     mcp_client = BankingMCPClient(

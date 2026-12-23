@@ -95,6 +95,15 @@ def parse_judge_json(raw_text: str, expected_metric: str) -> JudgeJSONOutput:
     return JudgeJSONOutput(**data)
 
 
+def _bound_context(text: str, max_chars: int) -> str:
+    """Bound judge context explicitly so truncation is never silent."""
+    if not text:
+        return "(none)"
+    if len(text) <= max_chars:
+        return text
+    return text[:max_chars] + f"\n...[TRUNCATED: {len(text) - max_chars} chars omitted]"
+
+
 class OllamaLLMJudge:
     """Runs structured rubric evaluations using a local Ollama model."""
 
@@ -130,10 +139,10 @@ class OllamaLLMJudge:
             f"METRIC: {metric}\n"
             f"RUBRIC: {rubric}\n\n"
             f"USER QUERY:\n{user_query}\n\n"
-            f"RETRIEVED CONTEXT:\n{retrieved_context[:3500] or '(none)'}\n\n"
-            f"MCP TOOL RESULTS:\n{tool_results[:2000] or '(none)'}\n\n"
+            f"RETRIEVED CONTEXT:\n{_bound_context(retrieved_context, 6000)}\n\n"
+            f"MCP TOOL RESULTS:\n{_bound_context(tool_results, 6000)}\n\n"
             f"REFERENCE ANSWER:\n{reference_answer or '(not provided)'}\n\n"
-            f"GENERATED ANSWER:\n{generated_answer[:2500]}\n\n"
+            f"GENERATED ANSWER:\n{_bound_context(generated_answer, 4000)}\n\n"
             "Return the JSON evaluation object now."
         )
 

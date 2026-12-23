@@ -15,6 +15,12 @@ from app.rag.embeddings import OllamaClient
 logger = logging.getLogger(__name__)
 
 _TOKEN_RE = re.compile(r"[a-z0-9]+")
+_STOPWORDS = {
+    "the", "and", "for", "with", "that", "this", "from", "are", "was", "were",
+    "what", "when", "where", "which", "who", "how", "why", "does", "did", "can",
+    "is", "in", "on", "of", "to", "a", "an", "my", "me", "i", "it", "be", "at",
+    "by", "or", "if", "not", "all", "any", "do", "has", "have", "had",
+}
 
 
 @dataclass
@@ -64,8 +70,10 @@ class RetrievalResult:
 
 
 def _lexical_overlap_score(query: str, text: str) -> float:
-    """Compute normalized token overlap between query and candidate chunk."""
-    q_tokens = {t for t in _TOKEN_RE.findall(query.lower()) if len(t) > 2}
+    """Compute stopword-filtered normalized token overlap between query and text."""
+    q_tokens = {
+        t for t in _TOKEN_RE.findall(query.lower()) if len(t) > 1 and t not in _STOPWORDS
+    }
     if not q_tokens:
         return 0.0
     t_tokens = set(_TOKEN_RE.findall(text.lower()))
@@ -74,7 +82,7 @@ def _lexical_overlap_score(query: str, text: str) -> float:
 
 
 class RAGRetriever:
-    """Queries Qdrant using Ollama embeddings with optional lexical reranking."""
+    """Queries Qdrant using Ollama embeddings with title-weighted reranking and noise pruning."""
 
     def __init__(
         self,
@@ -84,6 +92,8 @@ class RAGRetriever:
         qdrant_api_key: str = "",
         top_k: int = 5,
         similarity_threshold: float = 0.35,
+        min_rerank_score: float = 0.50,
+        relative_score_ratio: float = 0.78,
         enable_reranking: bool = True,
     ) -> None:
         self.ollama = ollama_client
@@ -92,6 +102,8 @@ class RAGRetriever:
         self.qdrant_api_key = qdrant_api_key or None
         self.top_k = top_k
         self.similarity_threshold = similarity_threshold
+        self.min_rerank_score = min_rerank_score
+        self.relative_score_ratio = relative_score_ratio
         self.enable_reranking = enable_reranking
 
     def _make_client(self) -> AsyncQdrantClient:
@@ -200,13 +212,23 @@ class RAGRetriever:
         if do_rerank and chunks:
             t2 = time.perf_counter()
             for c in chunks:
-                lex = _lexical_overlap_score(query, f"{c.document_id} {c.title} {c.content}")
-                # Exact document ID mention gets a gentle boost
+                title_lex = _lexical_overlap_score(query, f"{c.title} {c.category.replace('_', ' ')}")
+                body_lex = _lexical_overlap_score(query, f"{c.document_id} {c.content}")
+                # Exact document ID mention gets an explicit boost
                 id_boost = 0.15 if c.document_id.lower() in query.lower() else 0.0
-                combined = 0.72 * c.vector_score + 0.28 * lex + id_boost
+                combined = 0.58 * c.vector_score + 0.22 * title_lex + 0.20 * body_lex + id_boost
                 c.rerank_score = min(1.0, combined)
                 c.score = c.rerank_score
             chunks.sort(key=lambda x: x.score, reverse=True)
+
+            # Drop low-confidence hits entirely (helps insufficient-context queries)
+            chunks = [c for c in chunks if c.score >= self.min_rerank_score]
+
+            # Relative gap pruning reduces noisy tail chunks while keeping strong multi-doc hits
+            if chunks and self.relative_score_ratio > 0:
+                cutoff = chunks[0].score * self.relative_score_ratio
+                chunks = [c for c in chunks if c.score >= cutoff]
+
             rerank_ms = (time.perf_counter() - t2) * 1000.0
 
         return RetrievalResult(

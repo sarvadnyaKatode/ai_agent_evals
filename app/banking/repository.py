@@ -166,6 +166,10 @@ class BankingRepository:
         cust = self.customers.get(customer_id)
         return cust.account_id if cust else None
 
+    def get_customer_account_ids(self, customer_id: str) -> set[str]:
+        self.ensure_loaded()
+        return {a.account_id for a in self.accounts.values() if a.customer_id == customer_id}
+
     def get_customer_card_ids(self, customer_id: str) -> list[str]:
         self.ensure_loaded()
         return [c.card_id for c in self.cards.values() if c.customer_id == customer_id]
